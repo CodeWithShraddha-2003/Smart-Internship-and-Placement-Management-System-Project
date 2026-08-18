@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #1e3c72;
+    color: white;
+    padding: 15px;
+    font-size: 20px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #2a5298;
+    position: fixed;
+    padding-top: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    margin: 5px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: #1e3c72;
+}
+
+/* MAIN CONTENT */
+.main {
+    margin-left: 230px;
+    padding: 20px;
+}
+
+/* CARD DESIGN */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    display: inline-block;
+    width: 200px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* FORM CONTAINER */
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    margin: 50px auto;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #2a5298;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e3c72;
+}
+.slide {
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+.form-slider {
+    width: 100%;
+}
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background: #2a5298;
+    color: white;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #1e3c72;
+}
+
+.profile-side {
+    text-align: center;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.side-profile-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 5px;
+}
+
+.profile-panel {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+
